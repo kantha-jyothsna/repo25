@@ -2,7 +2,7 @@ node('built-in')
 {
     stage('Continuous Download_master') 
 	{
-    git 'https://github.com/yankils/hello-world.git'
+    git 'https://github.com/kantha-jyothsna/hello-world.git'
 	}
     stage('Continuous Build_master') 
 	{
